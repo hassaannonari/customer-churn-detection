@@ -16,3 +16,5 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m src.train
 .venv/bin/python -m streamlit run app.py
+
+https://customerchurndetect.streamlit.app/
